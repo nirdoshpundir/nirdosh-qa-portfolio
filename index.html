@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nirdosh Kumar | Senior QA Tester</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --bf-red: #c40000;
+  --dark-bg: #0d0d0d;
+  --card-bg: #1a1a1a;
+  --text: #f5f5f5;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg,#200000,#000);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  background: radial-gradient(circle at center, rgba(196,0,0,0.5), #000);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  flex-direction:column;
+  padding:20px;
+}
+
+.hero h1 {
+  font-family:'Orbitron',sans-serif;
+  font-size:3rem;
+  color:var(--bf-red);
+}
+
+.hero h2 {
+  margin-top:15px;
+  height:40px;
+  font-weight:400;
+}
+
+.hero p {
+  max-width:850px;
+  margin-top:20px;
+  opacity:.9;
+  line-height:1.6;
+}
+
+.btn {
+  margin:15px 10px;
+  padding:12px 28px;
+  border:2px solid var(--bf-red);
+  color:var(--bf-red);
+  text-decoration:none;
+  display:inline-block;
+  transition:.3s;
+  font-weight:500;
+}
+
+.btn:hover {
+  background:var(--bf-red);
+  color:#000;
+}
+
+/* SECTIONS */
+
+section {
+  padding:80px 10%;
+}
+
+.section-title {
+  font-family:'Orbitron',sans-serif;
+  font-size:2rem;
+  color:var(--bf-red);
+  margin-bottom:40px;
+}
+
+.card {
+  background:var(--card-bg);
+  padding:25px;
+  margin-bottom:25px;
+  border-left:4px solid var(--bf-red);
+  opacity:0;
+  transform:translateY(40px);
+  transition:.6s ease;
+}
+
+.card.show {
+  opacity:1;
+  transform:translateY(0);
+}
+
+.card h3 {
+  color:var(--bf-red);
+  margin-bottom:15px;
+}
+
+ul { padding-left:20px; line-height:1.6; }
+
+/* CONTACT */
+
+.contact-card {
+  text-align:center;
+  background:var(--card-bg);
+  padding:30px;
+  border-left:4px solid var(--bf-red);
+}
+
+.contact-card a {
+  color:var(--bf-red);
+  text-decoration:none;
+}
+
+footer {
+  text-align:center;
+  padding:30px;
+  background:#000;
+  font-size:.9rem;
+  opacity:.7;
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<div class="hero">
+  <h1>Nirdosh Kumar</h1>
+  <h2><span id="typing"></span></h2>
+
+  <p>
+    Senior QA Tester experienced in AAA console and PC game development.
+    Skilled in functional testing, regression validation, compliance testing,
+    build stability verification, gameplay validation, and cross-team coordination
+    within large-scale production environments.
+  </p>
+
+  <a href="#experience" class="btn">View Experience</a>
+
+  <!-- Resume Download -->
+  <a href="Nirdosh_Kumar_Resume.pdf" download class="btn">
+    📄 Download Resume
+  </a>
+
+  <a href="https://linkedin.com/in/nirdosh-kumar-1bb0a9272" target="_blank" class="btn">
+    🔗 LinkedIn
+  </a>
+</div>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+
+  <div class="card">
+    <h3>Electronic Arts – Senior QA Tester</h3>
+    <ul>
+      <li>Supported Battlefield 6 testing across console and PC platforms.</li>
+      <li>Performed smoke validation and communicated build readiness.</li>
+      <li>Assisted in execution coordination and daily test alignment.</li>
+      <li>Collaborated with cross-regional teams to resolve blockers and tool issues.</li>
+      <li>Maintained documentation and improved onboarding processes.</li>
+      <li>Conducted gameplay and VOIP testing with structured feedback.</li>
+      <li>Provided troubleshooting support for PS5 and Xbox Series environments.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Keywords Studios – Technical QA Tester</h3>
+    <ul>
+      <li>Led compliance testing for AAA titles across Xbox and PC platforms.</li>
+      <li>Executed regression and functional passes to ensure release stability.</li>
+      <li>Collaborated with development teams to validate fixes.</li>
+      <li>Managed structured defect tracking and reporting.</li>
+      <li>Mentored and supported junior QA team members.</li>
+    </ul>
+  </div>
+
+  <!-- NEW SECTION -->
+
+  <div class="card">
+    <h3>Keywords Studios – Functional QA Tester (Expert – Games)</h3>
+    <ul>
+      <li>Executed comprehensive functional testing across gameplay systems, UI, and core mechanics.</li>
+      <li>Validated game progression, mission flows, and feature functionality.</li>
+      <li>Performed regression testing to ensure stability after builds and patches.</li>
+      <li>Verified platform-specific behaviors across console and PC environments.</li>
+      <li>Reproduced reported issues with detailed replication steps.</li>
+      <li>Collaborated with designers and developers to clarify feature intent.</li>
+      <li>Conducted exploratory testing to identify edge-case scenarios.</li>
+      <li>Ensured compliance with platform certification standards.</li>
+      <li>Delivered structured daily and milestone-based status updates.</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section>
+  <h2 class="section-title">Contact</h2>
+
+  <div class="contact-card">
+
+    <!-- Gmail Direct Compose -->
+    <p><strong>Email:</strong> 
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nirdoshsingh16@gmail.com" target="_blank">
+        nirdoshsingh16@gmail.com
+      </a>
+    </p>
+
+    <p><strong>Phone:</strong> +91 9711270826</p>
+
+    <p><strong>Location:</strong> Hyderabad, India</p>
+
+    <p><strong>LinkedIn:</strong> 
+      <a href="https://linkedin.com/in/nirdosh-kumar-1bb0a9272" target="_blank">
+        linkedin.com/in/nirdosh-kumar-1bb0a9272
+      </a>
+    </p>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Nirdosh Kumar | Senior QA Tester Portfolio
+</footer>
+
+<script>
+
+/* Typing Effect */
+
+const roles = [
+  "Senior QA Tester",
+  "Technical/Compliance QA Tester",
+  "Functional & Regression Testing Expert",
+];
+
+let i=0, j=0, current="", isDeleting=false;
+const typingElement=document.getElementById("typing");
+
+function typeEffect(){
+  current=roles[i];
+  if(!isDeleting){
+    typingElement.textContent=current.substring(0,j++);
+    if(j>current.length){
+      isDeleting=true;
+      setTimeout(typeEffect,1500);
+      return;
+    }
+  } else {
+    typingElement.textContent=current.substring(0,j--);
+    if(j===0){
+      isDeleting=false;
+      i=(i+1)%roles.length;
+    }
+  }
+  setTimeout(typeEffect,isDeleting?50:100);
+}
+typeEffect();
+
+/* Scroll Animation */
+
+const cards=document.querySelectorAll('.card');
+window.addEventListener('scroll',()=>{
+  const trigger=window.innerHeight*0.85;
+  cards.forEach(card=>{
+    if(card.getBoundingClientRect().top<trigger){
+      card.classList.add('show');
+    }
+  });
+});
+
+</script>
+
+</body>
+</html>
